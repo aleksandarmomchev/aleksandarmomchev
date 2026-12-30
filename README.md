@@ -1,6 +1,6 @@
 # Aleksandar Momchev
 
-Automation & Integration Specialist based in Varna, Bulgaria.
+Founder of AI Pipelines | AI Automation & Integration Engineer based in Varna, Bulgaria.
 
 I design, build and maintain independent technical systems involving workflow automation, API integration, self-hosted infrastructure, market-data processing, WordPress and AI-assisted content operations.
 
@@ -15,12 +15,19 @@ I design, build and maintain independent technical systems involving workflow au
 - WordPress and WordPress REST API
 - Technical SEO and publishing automation
 - JavaScript for workflow logic and data transformation
-- Basic Python scripting
+- Python for workflow orchestration, API integration and data processing
 - Self-hosted AI infrastructure
 - Monitoring, health checks and troubleshooting
 - Market-data processing and alert automation
 
 ## Featured Projects
+
+### AI Pipelines
+
+AI Pipelines focuses on workflow automation, API integration, controlled AI agents, troubleshooting and reliable production architecture.
+
+- Website: https://aipipelines.tech/
+- Technical portfolio: https://github.com/aleksandarmomchev/automation-integration-portfolio
 
 ### AI Tuning
 
@@ -38,7 +45,7 @@ I personally configure and maintain:
 - local AI services
 - supporting infrastructure
 
-- Website: https://aituning.io
+- Website: https://aituning.tech/
 - GitHub organization: https://github.com/AITuningEU
 
 ### WaveFibs
@@ -81,24 +88,24 @@ My public technical portfolio contains sanitized project documentation and troub
 
 - Portfolio: https://github.com/aleksandarmomchev/automation-integration-portfolio
 
-## Current Objective
+## Professional Collaboration
 
-I am seeking a fully remote junior or associate position in:
+Open to B2B engineering engagements and remote roles involving:
 
 - Automation and API integration
 - Technical support and implementation
 - WordPress and technical SEO
-- Linux and junior infrastructure
+- Linux infrastructure and self-hosted services
 - AI workflow and content operations
 - Data and website operations
 
-I am based in Bulgaria, available to start immediately and able to work up to 40 hours per week.
+Based in Varna, Bulgaria. Available for project-based engagements and remote work; scope and availability are agreed for each engagement.
 
 ## Links
 
 - GitHub: https://github.com/aleksandarmomchev
 - LinkedIn: https://www.linkedin.com/in/aleksandar-momchev-700885144
 - Portfolio: https://github.com/aleksandarmomchev/automation-integration-portfolio
-- AI Tuning: https://aituning.io
+- AI Tuning: https://aituning.tech/
 - WaveFibs: https://wavefibs.com
 - Eat With Rhythm: https://eatwithrhythm.com
